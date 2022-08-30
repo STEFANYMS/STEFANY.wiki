@@ -1,7 +1,8 @@
 #### Planeación
-* [Contrato](contrato_aplicación)
+
 #### Contrato
 
+* [Contrato](contrato_aplicación)
 
 #### Acta de inicio
 
