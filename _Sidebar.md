@@ -18,4 +18,8 @@
 
 ### Diseño
 
-* [Diseño]()
+* [Diseño de modelo B.D](Diseño)
+* [Diseño de clases](Diseño)
+* [Diseño de selección](Diseño)
+* [Pruebas de construcción](Diseño)
+* [Implementación](Diseño)
