@@ -6,12 +6,16 @@
 
 #### Acta de inicio
 
-* [Acta de Inicio](actainicio_aplicaión)
+* [Acta de Inicio](actadeinicio_aplicaión)
 
 #### Cronograma
 
 * [Cronograma](cronograma)
 
-### Cronograma de entregas para App Compra_Venta
+### Análisis
 
-* [Cronograma](cronograma)
+* [Análisis](Requerimientos)
+
+### Diseño
+
+*[Diseño]()
