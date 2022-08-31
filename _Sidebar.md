@@ -11,3 +11,7 @@
 #### Cronograma
 
 * [Cronograma](cronograma)
+
+### Cronograma de entregas para App Compra_Venta
+
+* [Cronograma](cronograma)
