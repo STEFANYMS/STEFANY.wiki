@@ -14,8 +14,8 @@
 
 ### Análisis
 
-* [Análisis](Requerimientos)
+* [Requerimientos]
 
 ### Diseño
 
-*[Diseño]()
+* [Diseño]()
