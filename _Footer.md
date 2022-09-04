@@ -1,3 +1,6 @@
+
+***Aplicación App Compra_Venta***
+
 **1** Construir una aplicación que guarde la compra y la venta de artículos (lista)
 
 **2** Registrar producto de venta y producto de compra
