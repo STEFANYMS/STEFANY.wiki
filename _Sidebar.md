@@ -16,7 +16,7 @@
 
 * [Requerimientos](Requerimientos)
 * [Evaluación de Requerimientos](Evaluación_Requerimientos)
-* [Acta de oficialización](Acta de oficialización)
+* [Acta de oficialización](Acta_oficialización)
 
 ### Diseño
 
