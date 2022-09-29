@@ -22,9 +22,8 @@
 | Flujo Alterno|  |
 | ------------- | ------------- |
 | Paso | Solución|
-| 3. Verificar campos vacíos
-| 4. Guardar el ingreso de datos y la descripción del articulo| 3.1. Mostrar el mensaje "Ingresar todos los datos solicitados"|
-||4.1. Mensaje "Los datos y la descripción no han sido guardados satisfactoriamente"|
+| 2. Verificar recibo final|| 2.1. Mensaje “Recibo no generado.”|
+
 
 
 | Excepciones |  |
