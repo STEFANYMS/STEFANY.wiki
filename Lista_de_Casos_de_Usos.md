@@ -1,3 +1,4 @@
-| codigo | nombre |
-| --- | --- |
-| [CU1](Adicionar_Datos) | Adicionar Datos |
+| código | nombre corto |prioridad |
+| --- | --- |------------------|
+| [CU1](Adicionar_Datos) | Adicionar Datos |[ ]Alta|[ ] Media|[ ]Baja|
+| [CU2](Asignar_Prorroga)| Adicionar Prorroga |[ ]Alta|[ ] Media|[ ]Baja|
