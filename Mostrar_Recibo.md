@@ -22,7 +22,7 @@
 | Flujo Alterno|  |
 | ------------- | ------------- |
 | Paso | Solución|
-| 2. Verificar recibo final|| 2.1. Mensaje “Recibo no generado.”|
+| 2. Verificar recibo final| 2.1. Mensaje “Recibo no generado.”|
 
 
 
