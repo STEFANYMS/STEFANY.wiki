@@ -15,7 +15,7 @@
 ### Análisis
 
 * [Requerimientos](Requerimientos)
-* [Lista de Casos de usos](Lista de Casos de usos)
+* [Lista de Casos de usos](Lista_de_Casos_de_usos)
 * [Acta de oficialización](Acta_oficialización)
 
 ### Diseño
