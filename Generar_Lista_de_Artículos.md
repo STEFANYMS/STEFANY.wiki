@@ -22,7 +22,7 @@
 | Flujo Alterno|  |
 | ------------- | ------------- |
 | Paso | Solución|
-| 2. Generar lista de artículos ingresados en el día| 2.1. Mensaje “Lista no generada”|
+| 2. Generar lista de artículos ingresados en el día| 2.1.Mensaje “Lista no generada”|
 
 
 
