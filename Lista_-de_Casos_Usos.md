@@ -3,7 +3,7 @@
 | Código | CU1 |
 | Nombre | Adicionar Datos |
 |Actor| Usuario |
-| Descripción |Ingresará el nombre, cédula y teléfono del comprador o vendedor. Se ingresa una característica del producto a dejar en la compra-venta al cual el usuario le asigna un valor.|
+| Descripción |Ingresará el nombre completo, cédula (números) y teléfono (números) del comprador o vendedor. Se ingresa una característica del producto a dejar en la compra-venta al cual el usuario le asigna un valor.|
 |Datos de Entrada |Datos del comprador / vendedor  y características del producto.|
 |Datos de Salida| N/A|
 |Requerimiento Base| R.1|
