@@ -17,7 +17,7 @@
 * [Requerimientos](Requerimientos)
 * [Lista de Casos de usos](Lista_de_Casos_de_Usos)
 * [Acta de oficialización](Acta_oficialización)
-* [Diagrama de casos de Usos](Diagrama de caso)
+* [Diagrama de conceptos](Diagrama_de_conceptos)
 
 ### Diseño
 
