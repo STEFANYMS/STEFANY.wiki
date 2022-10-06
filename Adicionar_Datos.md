@@ -10,7 +10,7 @@
 |Pre-condiciones |N/A|
 |Pos-condiciones|N/A|
 |Dependencias| N/A|
-|Mackup|
+|Mackup|![Diagrama sin título drawio](https://user-images.githubusercontent.com/112135213/194418470-74637c26-3d12-441f-8653-ab6ce296dfdb.png)
 |Autor| Stefany Moreno Samudio - 27 / 09 / 2022
 
 
