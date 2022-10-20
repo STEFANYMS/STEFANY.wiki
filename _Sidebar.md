@@ -18,6 +18,7 @@
 * [Lista de Casos de usos](Lista_de_Casos_de_Usos)
 * [Acta de oficialización](Acta_oficialización)
 * [Diagrama de conceptos](Diagrama_de_conceptos)
+* [Diagrama de casos de uso](Diagrama_de_casos_de_uso)
 
 ### Diseño
 
