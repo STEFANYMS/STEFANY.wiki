@@ -1,0 +1,1 @@
+![Diagrama de Casos de Uso PNG](https://user-images.githubusercontent.com/112135213/197068050-c46bad0b-f06b-4afa-ade5-788a0d83aa5c.png)
