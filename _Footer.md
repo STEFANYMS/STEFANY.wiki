@@ -7,6 +7,9 @@ _**Desarrollado por:**_
 
 Stefany Moreno Samudio
 
+_**Contacto del desarrollador:**_
+
+smorenos1@ucentral.edu.co
 
 _**Cliente:**_
 
