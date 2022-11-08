@@ -1,0 +1,1 @@
+![Diagrama Entidad Relación](https://user-images.githubusercontent.com/112135213/200682486-6b6581cb-f085-416e-86fc-08a5d8c93495.jpg)
