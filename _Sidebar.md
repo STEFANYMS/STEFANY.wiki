@@ -19,6 +19,7 @@
 * [Diagrama de conceptos](Diagrama_de_conceptos)
 * [Diagrama de casos de uso](Diagrama_de_casos_de_uso)
 * [Diagrama de dominio](Diagrama_de_dominio)
+* [Diagrama de Entidad Relación](Diagrama_de_Entidad_Relación)
 ### Diseño
 
 * [Diseño de modelo B.D](Diseño)
