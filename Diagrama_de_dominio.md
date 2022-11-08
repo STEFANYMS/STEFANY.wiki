@@ -1,0 +1,1 @@
+![Diagrama de Dominio](https://user-images.githubusercontent.com/112135213/200622375-63fbae6f-7f86-48a9-91fa-1b8fb5ac817c.png)
